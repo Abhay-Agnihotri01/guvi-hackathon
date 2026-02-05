@@ -1,0 +1,34 @@
+# Build artifacts
+backend/target/
+backend/logs/
+backend/uploads/
+frontend/dist/
+frontend/build/
+
+# Dependencies
+node_modules/
+backend/.mvn/
+ai-service/venv/
+ai-service/env/
+
+# Cache directories
+ai-service/speechbrain_cache/
+ai-service/tmp_model/
+ai-service/__pycache__/
+
+# Environment files
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
